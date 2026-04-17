@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+        .h2element{
+            color: blue;
+        }
+    </style>
+    
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button id="secondbutton">2nd click me</button>
+    <div id="box" style="height: 200px; width: 200px; background-color: red;">
+      <h1></h1>
+    </div>
+    <p>jkdafgdak</p>
+
+
+    <div id="greenbox" style="height: 500px; width: 500px; background-color: green;">
+        <h1 id="greenboxh1">im h1 inside div</h1>
+
+    </div>
+
+    <button onclick='clickme()'>CLick me</button>
+
+
+
+    <script>
+        let secondbutton=document.getElementById("secondbutton");
+      // secondbutton.addEventListener(what action, what to do when action happens)
+secondbutton.addEventListener("click",function(){
+    alert("2nd button has been clicked");
+})
+      function clickme(){
+        alert("button has been clicked");
+      }
+
+
+
+        let h1js = document.createElement("h1")
+       h1js.innerText="im h1 created by js and i am inside div";
+        console.log(h1js);
+
+        let box=document.getElementById("box");
+        box.appendChild(h1js);
+
+        box.style.marginTop="1020px";
+        box.style.backgroundColor="blue";
+        //    margin-top:1020px;
+        //    background-color: red;
+        let ptag=document.createElement("p");
+        ptag.innerText="i am p tag created by js and i am inside div";
+        box.appendChild(ptag);
+
+
+        let h2js=document.createElement("h2");
+        h2js.innerText="im h2 created by js and i am inside div";
+      h2js.classList.add("h2element")
+
+        // h2js.style.color="red";
+
+
+        let body=document.body;
+        body.appendChild(h2js);
+
+
+
+        let greenbox= document.getElementById("greenbox");
+        let greenboxh1=document.getElementById("greenboxh1");
+        greenbox.removeChild(greenboxh1);
+        body.removeChild(greenbox);
+
+    </script>
+</body>
+</html>
