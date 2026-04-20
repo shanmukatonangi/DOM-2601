@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+
+        .like{
+            background-color: blue;
+        }
+        .red{
+            color:red;
+            background-color: red;
+        }
+
+        .first{
+            background-color: yellow;
+            color: red;
+        }
+
+
+        .second{
+            color: blue;
+        }
+        </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- <button onclick="handleclick()">Click me</button>
+    <p>unchanged</p>
+    <h1>im h1</h1> -->
+
+    <button class="like" >Like</button>
+
+    <h1 class="first second">im h1</h1>
+
+
+
+    <script>
+    // let button=document.querySelector("button");
+
+    // function handleclick(){
+
+
+    //     // let ptag=document.getElementsByTagName("p");
+    //     // console.log(ptag);
+    //     //ptag=[p]
+    //     let ptag=document.querySelector("p");
+    //     ptag.innerText="im p but changed by js using query selector";
+    // }
+
+    // let button=document.querySelector("button");
+    // button.addEventListener("click",function(){
+    //   let h1tag=document.querySelector("h1");
+    //   h1tag.innerText="im h1 but changed by js using event listener";  
+    // })
+
+    // button.addEventListener("click",function(){
+    //     let h1tag=document.querySelector("h1");
+    //     h1tag.style.color="red";
+    // })
+
+    //  button.addEventListener("click",function(){
+    //     let h1tag=document.querySelector("h1");
+    //     h1tag.style.backgroundColor="yellow";
+    // })
+
+    let button=document.querySelector("button");
+    button.addEventListener("click",function(){
+        button.classList.toggle("red");
+    })
+
+
+   
+
+
+
+    </script>
+</body>
+</html>

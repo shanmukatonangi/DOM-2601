@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form>
+        <button type="submit">Submit</button>
+    </form>
+
+    <input id="input" onchange="handleChange()" type="text" placeholder="type something here">
+    <ul></ul>
+
+
+    <script>
+
+        let button=document.querySelector("button");
+        button.addEventListener("click",function(event){
+            event.preventDefault();
+            console.log(event)
+        })
+
+        // let input=document.querySelector("input");
+        // input.addEventListener("keypress",function(event){
+        //     console.log(event.key);
+        // })
+
+        function handleChange(){
+            console.log("changed")
+        }
+
+        let input=document.getElementById("input");
+        input.addEventListener("change",function(e){
+            let ul=document.querySelector("ul");
+            let li=document.createElement("li");
+            li.innerText=input.value;
+            ul.appendChild(li);
+        })
+
+    </script>
+</body>
+</html>
